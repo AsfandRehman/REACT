@@ -1,0 +1,18 @@
+// javascript is written before return
+// html is written after return
+
+// whatever we import or export or name of any function its first letter should always be capital
+
+// javascript is defined by {} sign in html or other files
+
+// class is now known as className
+
+// camel case should be used in event listeners like onClick C is capital
+
+// <> used to write something outside default app </>
+
+// in app.js everything should be write in div
+
+// to import we write any name for it and then the place from folders
+
+// to export we write (export default (function name))

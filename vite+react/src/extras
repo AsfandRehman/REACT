@@ -1,0 +1,16 @@
+// first we write this to install package
+
+// npm create vite@latest 
+
+// this will create package but without node_modules folder
+// so we install non_modules folder by (npm install)
+// it will install non_modules
+
+// live it by
+// npm run dev
+// choose react then javascript
+// cntrl+click link
+
+// useState is a function where we change one value to another value
+
+// we can add css by style={{background:"red"}}
